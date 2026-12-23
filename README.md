@@ -9,6 +9,7 @@ Live: https://warmbier.de
 - `fonts/` – Schriften Archivo und JetBrains Mono (SIL Open Font License, Lizenztexte liegen dabei)
 - `bilder/` – Porträt für die Startseite (verfremdete Version)
 - `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `og-image.png` – Icons und Vorschaubild
+- `relax/` – private, mit Passwort verschlüsselte Offline-Web-App (Inhalt nur als Chiffretext)
 - `CNAME` – Domain für GitHub Pages (muss bleiben)
 
 ## Hosting
