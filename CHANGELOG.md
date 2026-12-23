@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-## Dezember 2026 – Relax-Karte
+## Dezember 2026 – Relax App
 - Neuer Ordner `relax/`: verschlüsselte Offline-Web-App (Passwortabfrage, Service Worker nur für `/relax/`), noindex
 
 ## Oktober 2026 – Texte, Porträt, Dokumentation
