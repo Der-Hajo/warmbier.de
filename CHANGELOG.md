@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## Dezember 2026 – Relax App (Designs)
+- Zusatzdesigns und Termine je Person in der verschlüsselten Fassung
+
 ## Dezember 2026 – Relax App (Update)
 - Neue verschlüsselte Fassung unter `relax/`
 
