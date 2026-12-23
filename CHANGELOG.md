@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## Dezember 2026 – Relax App (Update)
+- Neue verschlüsselte Fassung unter `relax/`
+
 ## Dezember 2026 – Relax App
 - Neuer Ordner `relax/`: verschlüsselte Offline-Web-App (Passwortabfrage, Service Worker nur für `/relax/`), noindex
 
