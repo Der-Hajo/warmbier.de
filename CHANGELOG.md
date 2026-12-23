@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## Dezember 2026 – Relax App (Manifest)
+- Manifest ohne Beschreibung, neue verschlüsselte Fassung
+
 ## Dezember 2026 – Relax App (Installierbar)
 - Manifest mit id und scope, Installieren-Knopf, Favicon (verschlüsselte Fassung)
 
