@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## Dezember 2026 – Relax App (Inhalte)
+- Neue verschlüsselte Fassung
+
 ## Dezember 2026 – Relax App (Design bleibt beim Aktualisieren)
 - Neue verschlüsselte Fassung
 
