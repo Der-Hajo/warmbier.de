@@ -1,5 +1,8 @@
 # Änderungsprotokoll
 
+## Januar 2027 – Relax App (Wetter)
+- Neue verschlüsselte Fassung mit Wetteransicht
+
 ## Dezember 2026 – Relax App (Inhalte)
 - Neue verschlüsselte Fassung
 
